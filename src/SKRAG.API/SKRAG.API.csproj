@@ -12,6 +12,8 @@
 
         <EnableSKExperimentalFeatures>true</EnableSKExperimentalFeatures>
 
+        <RootNamespace>SKRAG</RootNamespace>
+
     </PropertyGroup>
 
     <ItemGroup>

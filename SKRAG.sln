@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SKRAG", "SKRAG\SKRAG.csproj", "{7FB08BFD-748E-41FF-82EE-35B660E438D9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SKRAG.API", "src\SKRAG.API\SKRAG.API.csproj", "{7FB08BFD-748E-41FF-82EE-35B660E438D9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
